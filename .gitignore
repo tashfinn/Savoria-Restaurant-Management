@@ -1,0 +1,15 @@
+# Allowlist: source, test jars, build scripts and docs only.
+/*
+!/.gitignore
+!/README.md
+!/.classpath
+!/.project
+!/run.bat
+!/build_jar.bat
+!/src/
+!/lib/
+!/docs/
+
+bin/
+*.class
+*.dat
